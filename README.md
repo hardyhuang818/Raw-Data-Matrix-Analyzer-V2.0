@@ -1,5 +1,5 @@
 # Raw Data Matrix Analyzer V2.0
-
+### 基于Syna Test studio（TS6) 测试的log分析工具，仅个人学习，分析log数据使用。
 原始数据矩阵分析工具，用于分析和显示矩阵数据的统计信息。
 
 ## 功能特性
